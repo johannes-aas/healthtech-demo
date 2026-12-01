@@ -2,6 +2,17 @@
 
 HealthTech is a Bachelor's thesis project for Aker Solutions. This is the second group of students to work on the project.
 
+**[Try the live demo](https://healthtech-demo-theta.vercel.app/)**
+
+> [!NOTE]
+> This is a fork of the original thesis project, with some changes made after the thesis:
+>
+> - **Demo mode:** the frontend can run without a backend or database, using generated data, so a demo can be hosted as a static site. See the [demo mode README](./frontend/app/lib/demo/README.md).
+> - **Design:** this demo has some changes to the design and layout.
+> - **Removed from the frontend:** the registration page, the foreman's map page and the trend line charts are missing from this demo.
+>
+> The backend is unchanged. The screenshots below are from the original project.
+
 <table>
   <tr>
     <td rowspan="2" align="center" width="50%">
